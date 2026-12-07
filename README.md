@@ -24,9 +24,12 @@
 </p>
 
 
-**Team:** Aayush Chamria, Aryan Maheshwari, Arpit Sutaria, Rizwan Ahasan Pathan (USC DSCI 554, Team 2)
-
-**Research paper:** [Final Report](final-report.pdf)
+**Team:** Rizwan Ahasan Pathan, Aayush Chamria, Aryan Maheshwari, Arpit Sutaria
+**Affiliation:** M.S. in Applied Data Science, University of Southern California (USC)  
+**Project Type:** Data Visualization · Geospatial Analytics · Data Engineering  
+**Focus Areas:** Interactive Data Visualization, Spatial Analysis, Graph Algorithms, Street Network Analysis, Urban Mobility, Accessibility and Mobility Equity  
+**Developed Web Application:** [LA BikeScope](https://dsci-554.github.io/project-20263-team-2/)  
+**Project Report:** [Final Report](final-report.pdf)
 
 ## System architecture pipeline
 
