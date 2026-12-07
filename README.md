@@ -58,7 +58,7 @@
 </table>
 </div>
 <p align="center">
-  <img src="public/images/LA-BikeScope-Dataset-Summary-and-Results.png" width="90%">
+  <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="90%">
 </p>
 These figures are from the supplied `public/data/summary.json`; they describe the study area, not all county residents. The analysis is descriptive, not causal.
 
