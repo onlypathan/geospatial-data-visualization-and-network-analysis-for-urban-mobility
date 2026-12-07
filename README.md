@@ -28,7 +28,7 @@
 **Affiliation:** M.S. in Applied Data Science, University of Southern California (USC)  
 **Project Type:** Data Visualization · Geospatial Analytics · Data Engineering  
 **Focus Areas:** Interactive Data Visualization, Spatial Analysis, Graph Algorithms, Street Network Analysis, Urban Mobility, Accessibility and Mobility Equity  
-**Developed Web Application:** [LA BikeScope](https://dsci-554.github.io/project-20263-team-2/)  
+**Developed Web Application:** [LA BikeScope](https://onlypathan.github.io/geospatial-data-visualization-and-network-analysis-for-urban-mobility/) 
 **Project Report:** [Final Report](final-report.pdf)
 
 ---
@@ -53,7 +53,7 @@ LA BikeScope is an interactive visualization of Los Angeles Metro Bike Share. It
 
 Built with **Vue 3** and **Bootstrap 5**, with **deck.gl + MapLibre GL** maps and **D3** charts. The data is prepared by a Python pipeline (pandas, GeoPandas, OSMnx, SciPy).
 
-**Live site:** https://dsci-554.github.io/project-20263-team-2/
+**Live site:** https://onlypathan.github.io/geospatial-data-visualization-and-network-analysis-for-urban-mobility/
 
 ## What the site shows
 
