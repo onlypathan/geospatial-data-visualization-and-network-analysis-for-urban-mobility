@@ -79,6 +79,14 @@ Station, area and block-group names include their LA Times "Mapping L.A." neighb
 
 ### Routes to the 10 nearest docks (Reachability)
 
+<p align="center">
+  <img src="public/images/LA-BikeScope-Reachability-Analysis.png" width="90%">
+</p>
+
+<p align="center">
+  <em>Interactive Street Network Reachability and Walking Route Analysis</em>
+</p>
+
 Clicking anywhere on the Reachability map except a dock draws walking routes from that point to the 10 nearest
 docks. A red map pin marks the clicked point the routes start from. The routes are fetched live in the browser from free public walking routers on OpenStreetMap data:
 [Valhalla](https://valhalla1.openstreetmap.de) first, with [OSRM](https://routing.openstreetmap.de) as a fallback.
