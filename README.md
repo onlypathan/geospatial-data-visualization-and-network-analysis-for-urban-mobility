@@ -23,7 +23,7 @@
   <img alt="GeoJSON" src="https://img.shields.io/badge/GeoJSON-E25A1C?style=flat-square">
 </p>
 
-
+**Project Lead:** Rizwan Ahasan Pathan 
 **Team:** Rizwan Ahasan Pathan, Aayush Chamria, Aryan Maheshwari, Arpit Sutaria
 **Affiliation:** M.S. in Applied Data Science, University of Southern California (USC)  
 **Project Type:** Data Visualization · Geospatial Analytics · Data Engineering  
