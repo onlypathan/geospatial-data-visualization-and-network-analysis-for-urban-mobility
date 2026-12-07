@@ -31,7 +31,7 @@
 ## System architecture pipeline
 
 <p align="center">
-  <img src="public/images/LA-BikeScope-Mobility-Pipeline.webp" alt="LA BikeScope system architecture pipeline" width="100%">
+  <img src="public/images/pipeline.svg" width="70%">
 </p>
 
 ## Selected results
