@@ -41,7 +41,7 @@
 <p align="center">
   <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="80%">
 </p>
-These figures are from the supplied `public/data/summary.json`; they describe the study area, not all county residents. The analysis is descriptive, not causal.
+The results are derived from the processed dataset (`public/data/summary.json`) and reflect bike-share accessibility across the study area. The analysis highlights differences in walking accessibility between income groups without implying causal relationships.
 
 
 LA BikeScope is an interactive visualization of Los Angeles Metro Bike Share. It answers two questions:
