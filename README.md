@@ -36,17 +36,16 @@
 ## System Architecture Pipeline
 
 <p align="center">
-  <img src="public/images/LA-BikeScope-Mobility-Pipeline.webp" width="70%">
+  <img src="public/images/LA-BikeScope-Mobility-Pipeline.webp" alt="LA BikeScope System Architecture Pipeline" width="70%">
 </p>
 
 
-## Selected results
+## Selected Results
 
 
 <p align="center">
-  <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="80%">
+  <img src="public/images/Dataset-Summary-and-Selected-Results.png" alt="Dataset Summary and Accessibility Analysis Results" width="80%">
 </p>
-
 The results are derived from the processed dataset (`public/data/summary.json`) and reflect bike-share accessibility across the study area. The analysis highlights differences in walking accessibility between income groups without implying causal relationships.
 
 LA BikeScope is an interactive visualization of Los Angeles Metro Bike Share. It answers two questions: **when and where do people ride**, and **who lives close enough to a dock to ride at all**. It maps 377,007 trips (October 2025 – September 2026) between 237 stations, and the walking time along the real street network from every nearby census block group to its nearest dock, compared across lower- and higher-income neighborhoods.
@@ -55,7 +54,7 @@ Built with **Vue 3** and **Bootstrap 5**, with **deck.gl + MapLibre GL** maps an
 
 **Live site:** https://onlypathan.github.io/geospatial-data-visualization-and-network-analysis-for-urban-mobility/
 
-## What the site shows
+## Application Features
 
 | Tab | What it does |
 |---|---|
@@ -67,16 +66,16 @@ Built with **Vue 3** and **Bootstrap 5**, with **deck.gl + MapLibre GL** maps an
 
 Station, area and block-group names include their LA Times "Mapping L.A." neighborhood.
 
-## How to use it
+## How to Use
 
 - Use the tabs at the top (or the menu on a phone) to switch views. Each map has jump buttons (All areas, Downtown, Westside, North Hollywood) and a collapsible legend.
 - Controls float on the map's top-right corner. A "What this shows" box beside each map states what the current selection shows.
 - Hover anything on a map or chart for details; click docks, areas, block groups, list items or chart points to select them. **Clear** resets a selection.
 
-### Routes to the 10 nearest docks (Reachability)
+### Street Network Reachability Analysis
 
 <p align="center">
-  <img src="public/images/LA-BikeScope-Reachability-Analysis.png" width="90%">
+  <img src="public/images/LA-BikeScope-Reachability-Analysis.png" alt="Interactive Street Network Reachability and Walking Route Analysis" width="90%">
 </p>
 
 <p align="center">
@@ -98,7 +97,7 @@ docks. A red map pin marks the clicked point the routes start from. The routes a
 - Needs an internet connection, and the public servers are rate-limited (fair use). Their routes can differ slightly
   from the walking times on the map, which come from the project's own street-network calculation in step 3.
 
-## Run locally
+## 	How to Run (Locally)
 
 Requires Node.js 20 or newer and npm.
 
@@ -119,7 +118,7 @@ This builds the site and pushes `dist/` to the `gh-pages` branch (`--add` keeps 
 branch). In the repository's **Settings → Pages**, the source is *Deploy from a branch*, `gh-pages` / `(root)`.
 The site updates within a minute or two.
 
-## Data pipeline
+## Data Engineering Pipeline
 
 The site reads static files in `public/data/`, produced by the Python pipeline in `bikescope-data/`
 (details in `bikescope-data/README.md`).
@@ -145,7 +144,7 @@ boundaries (`bikescope-data/data/ref/la_neighborhoods.geojson`) are included in 
 Key settings: walking speed 1.33 m/s (about 4.8 km/h); thresholds 5, 10 and 15 minutes; a block group more than
 250 m from a walkable street has no route; areas group stations at most 1.5 km apart.
 
-## Project structure
+## Repository Structure
 
 ```
 index.html, vite.config.js, package.json   Vue app at the repository root
