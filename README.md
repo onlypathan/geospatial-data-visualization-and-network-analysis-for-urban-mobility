@@ -34,13 +34,12 @@
   <img src="public/images/LA-BikeScope-Mobility-Pipeline.webp" width="70%">
 </p>
 
-## Selected results
 
 ## Selected results
 
 
 <p align="center">
-  <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="90%">
+  <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="80%">
 </p>
 These figures are from the supplied `public/data/summary.json`; they describe the study area, not all county residents. The analysis is descriptive, not causal.
 
