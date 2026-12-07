@@ -28,7 +28,7 @@
 **Affiliation:** M.S. in Applied Data Science, University of Southern California (USC)  
 **Project Type:** Data Visualization · Geospatial Analytics · Data Engineering  
 **Focus Areas:** Interactive Data Visualization, Spatial Analysis, Graph Algorithms, Street Network Analysis, Urban Mobility, Accessibility and Mobility Equity  
-**Developed Web Application:** [LA BikeScope](https://onlypathan.github.io/geospatial-data-visualization-and-network-analysis-for-urban-mobility/)
+**Developed Web Application:** [LA BikeScope](https://onlypathan.github.io/geospatial-data-visualization-and-network-analysis-for-urban-mobility/)  
 **Project Report:** [Final Report](final-report.pdf)
 
 ---
