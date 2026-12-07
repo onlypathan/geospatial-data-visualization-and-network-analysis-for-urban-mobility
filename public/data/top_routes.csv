@@ -1,0 +1,11 @@
+from,to,trips,share_of_trips_pct
+Ocean Front Walk & Navy,Downtown Santa Monica E Line Station (North),3840,1.02
+Downtown Santa Monica E Line Station (North),Ocean Front Walk & Navy,2878,0.76
+Ocean Front Walk & North Venice,Downtown Santa Monica E Line Station (North),2527,0.67
+Ocean Front Walk & North Venice,Ocean Front Walk & Navy,2264,0.6
+Ocean Front Walk & Navy,Ocean Front Walk & North Venice,2252,0.6
+Downtown Santa Monica E Line Station (North),Ocean Front Walk & North Venice,1994,0.53
+Drake Stadium,Gateway Plaza,1976,0.52
+Main & 1st,Union Station West Portal,1654,0.44
+Union Station West Portal,Main & 1st,1205,0.32
+Park & Ocean Front Walk,Downtown Santa Monica E Line Station (North),1150,0.31

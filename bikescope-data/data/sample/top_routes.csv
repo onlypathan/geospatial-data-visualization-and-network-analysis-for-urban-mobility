@@ -1,0 +1,11 @@
+from,to,trips,share_of_trips_pct
+Sample Station 7,Sample Station 17,1685,4.21
+Sample Station 17,Sample Station 7,1665,4.16
+Sample Station 19,Sample Station 17,793,1.98
+Sample Station 17,Sample Station 19,755,1.89
+Sample Station 17,Sample Station 24,654,1.64
+Sample Station 17,Sample Station 26,634,1.58
+Sample Station 24,Sample Station 17,622,1.56
+Sample Station 26,Sample Station 17,591,1.48
+Sample Station 17,Sample Station 13,590,1.48
+Sample Station 13,Sample Station 17,568,1.42

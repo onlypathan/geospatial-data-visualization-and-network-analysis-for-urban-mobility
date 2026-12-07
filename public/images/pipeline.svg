@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<rect x="10" y="12" width="1180" height="66" rx="14" fill="#d32232"/>
+<rect x="10" y="6" width="1180" height="66" rx="14" fill="#142b48"/>
+<text x="600" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="white">LA BikeScope | System Architecture Pipeline</text>
+<rect x="10" y="100" width="220" height="185" rx="14" fill="#f2f7fa" stroke="#168579" stroke-width="2"/>
+<rect x="18" y="108" width="204" height="42" rx="9" fill="#168579"/>
+<text x="120" y="135" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="white">Data sources</text>
+<text x="120" y="182" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Metro trip CSVs</text>
+<text x="120" y="214" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Census ACS + boundaries</text>
+<text x="120" y="246" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">OpenStreetMap streets</text>
+<path d="M232 192 H247 M241 186 L247 192 L241 198" fill="none" stroke="#168579" stroke-width="3"/>
+<rect x="250" y="100" width="220" height="185" rx="14" fill="#f2f7fa" stroke="#168579" stroke-width="2"/>
+<rect x="258" y="108" width="204" height="42" rx="9" fill="#168579"/>
+<text x="360" y="135" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="white">Python ETL</text>
+<text x="360" y="182" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Clean trips and stations</text>
+<text x="360" y="214" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Join census attributes</text>
+<text x="360" y="246" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">GeoPandas / pandas</text>
+<path d="M472 192 H487 M481 186 L487 192 L481 198" fill="none" stroke="#168579" stroke-width="3"/>
+<rect x="490" y="100" width="220" height="185" rx="14" fill="#f2f7fa" stroke="#168579" stroke-width="2"/>
+<rect x="498" y="108" width="204" height="42" rx="9" fill="#168579"/>
+<text x="600" y="135" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="white">Network analysis</text>
+<text x="600" y="182" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">OSMnx walking graph</text>
+<text x="600" y="214" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Shortest walking paths</text>
+<text x="600" y="246" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">5 / 10 / 15 min access</text>
+<path d="M712 192 H727 M721 186 L727 192 L721 198" fill="none" stroke="#168579" stroke-width="3"/>
+<rect x="730" y="100" width="220" height="185" rx="14" fill="#f2f7fa" stroke="#168579" stroke-width="2"/>
+<rect x="738" y="108" width="204" height="42" rx="9" fill="#168579"/>
+<text x="840" y="135" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="white">Aggregation</text>
+<text x="840" y="182" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Hourly station flows</text>
+<text x="840" y="214" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Income comparisons</text>
+<text x="840" y="246" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">JSON / GeoJSON / CSV</text>
+<path d="M952 192 H967 M961 186 L967 192 L961 198" fill="none" stroke="#168579" stroke-width="3"/>
+<rect x="970" y="100" width="220" height="185" rx="14" fill="#f2f7fa" stroke="#168579" stroke-width="2"/>
+<rect x="978" y="108" width="204" height="42" rx="9" fill="#168579"/>
+<text x="1080" y="135" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="white">Interactive web app</text>
+<text x="1080" y="182" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">Vue 3 + Bootstrap</text>
+<text x="1080" y="214" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">deck.gl + MapLibre</text>
+<text x="1080" y="246" text-anchor="middle" font-family="Arial" font-size="15" fill="#142b48">D3 charts</text>
+</svg>
