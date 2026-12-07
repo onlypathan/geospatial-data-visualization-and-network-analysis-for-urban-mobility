@@ -111,12 +111,16 @@ npm run dev        # http://localhost:5173
 ## Deploy to GitHub Pages
 
 ```bash
-npx vite build && npx gh-pages -d dist --add
+npm install
+npm run build
+npx gh-pages -d dist --add
 ```
 
 This builds the site and pushes `dist/` to the `gh-pages` branch (`--add` keeps any other files already on that
 branch). In the repository's **Settings → Pages**, the source is *Deploy from a branch*, `gh-pages` / `(root)`.
 The site updates within a minute or two.
+
+---
 
 ## Data Engineering Pipeline
 
