@@ -38,25 +38,7 @@
 
 ## Selected results
 
-<div align="center">
-<table>
-  <tr>
-    <th>Income group (nearby block groups with known income)</th>
-    <th>Population within 10-minute walk</th>
-    <th>Population-weighted median walk</th>
-  </tr>
-  <tr>
-    <td align="center">Below county median</td>
-    <td align="center">50.11%</td>
-    <td align="center">10.0 min</td>
-  </tr>
-  <tr>
-    <td align="center">At or above county median</td>
-    <td align="center">38.35%</td>
-    <td align="center">12.7 min</td>
-  </tr>
-</table>
-</div>
+
 <p align="center">
   <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="90%">
 </p>
