@@ -160,12 +160,26 @@ public/data/           pipeline output read by the site
 public/images/         images and logos used on the About page
 bikescope-data/        Python data pipeline (steps 01–06)
 ```
+## Data Sources and Licenses
 
-## Data sources and licenses
+### Primary Data Sources
 
-- Metro Bike Share trip data and station table, LA Metro: https://bikeshare.metro.net/about/data/
-- U.S. Census Bureau 2024 cartographic boundary block groups and ACS 5-year estimates 2020–2024 (B19013 income, B01003 population): public domain.
-- LA Times "Mapping L.A." neighborhood boundaries, republished by Matt Stiles: https://stilesdata.com/la-geography/
-- OpenStreetMap contributors (walking network via OSMnx): Open Database License (ODbL).
-- Live walking routes on the Reachability tab: public Valhalla (https://valhalla1.openstreetmap.de) and OSRM (https://routing.openstreetmap.de) servers run by FOSSGIS, on OpenStreetMap data (ODbL).
-- Basemap © CARTO, map data © OpenStreetMap contributors.
+- **LA Metro Bike Share:** [Trip Data and Station Information](https://bikeshare.metro.net/about/data/)
+- **U.S. Census Bureau:** [American Community Survey (ACS) 5-Year Data](https://www.census.gov/data/developers/data-sets/acs-5year.html)
+- **U.S. Census Bureau:** [Cartographic Boundary Files](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html)
+- **LA Neighborhood Boundaries:** [Mapping L.A. — Neighborhood Geography](https://stilesdata.com/la-geography/)
+- **OpenStreetMap:** [Street Network Data and Licensing](https://www.openstreetmap.org/copyright)
+
+### Mapping and Routing Services
+
+- **Valhalla:** [Pedestrian Routing Service](https://valhalla1.openstreetmap.de)
+- **OSRM:** [Alternative Pedestrian Routing Service](https://routing.openstreetmap.de/routed-foot)
+- **MapLibre GL:** [Interactive Mapping Framework](https://maplibre.org/)
+- **CARTO:** [Basemap Attribution](https://carto.com/attributions)
+
+### Data Licensing
+
+- U.S. Census Bureau data: Public domain.
+- OpenStreetMap data: Open Database License (ODbL).
+- Basemap: © CARTO, © OpenStreetMap contributors.
+- Metro Bike Share data and neighborhood boundaries are subject to their respective source terms.
