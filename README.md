@@ -36,10 +36,27 @@
 
 ## Selected results
 
-| Income group (nearby block groups with known income) | Population within 10-minute walk | Population-weighted median walk |
-|---|---:|---:|
-| Below county median | 50.11% | 10.0 min |
-| At or above county median | 38.35% | 12.7 min |
+## Selected results
+
+<div align="center">
+<table>
+  <tr>
+    <th>Income group (nearby block groups with known income)</th>
+    <th>Population within 10-minute walk</th>
+    <th>Population-weighted median walk</th>
+  </tr>
+  <tr>
+    <td align="center">Below county median</td>
+    <td align="center">50.11%</td>
+    <td align="center">10.0 min</td>
+  </tr>
+  <tr>
+    <td align="center">At or above county median</td>
+    <td align="center">38.35%</td>
+    <td align="center">12.7 min</td>
+  </tr>
+</table>
+</div>
 
 These figures are from the supplied `public/data/summary.json`; they describe the study area, not all county residents. The analysis is descriptive, not causal.
 
