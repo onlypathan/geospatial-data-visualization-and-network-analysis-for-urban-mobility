@@ -1,4 +1,4 @@
-# LA BikeScope: Interactive Exploration of Metro Bike Share Patterns
+# <p align="center">LA BikeScope: Interactive Exploration of Metro Bike Share Patterns</p>
 
 <p align="center">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
@@ -31,7 +31,7 @@
 ## System architecture pipeline
 
 <p align="center">
-  <img src="public/images/pipeline.svg" width="70%">
+  <img src="public/images/LA-BikeScope-Mobility-Pipeline.webp" width="70%">
 </p>
 
 ## Selected results
