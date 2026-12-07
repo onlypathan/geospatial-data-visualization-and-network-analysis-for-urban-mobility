@@ -47,8 +47,7 @@
   <img src="public/images/Dataset-Summary-and-Selected-Results.png" width="80%">
 </p>
 The results are derived from the processed dataset (`public/data/summary.json`) and reflect bike-share accessibility across the study area. The analysis highlights differences in walking accessibility between income groups without implying causal relationships.
-
-</br>
+</br></br>
 LA BikeScope is an interactive visualization of Los Angeles Metro Bike Share. It answers two questions:
 **when and where do people ride**, and **who lives close enough to a dock to ride at all**. It maps
 377,007 trips (October 2025 – September 2026) between 237 stations, and the walking time along the real
